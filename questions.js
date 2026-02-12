@@ -24,15 +24,15 @@ const textQuestions = [
     },
     {
         type: "text",
-        question: "¿Cuál es el nombre del padre de Dalinar?",
-        answers: ["Gavilar", "Torol", "Sadeas", "Ialai"],
-        correct: 0
+        question: "¿Cuál es el nombre del padre de Kaladin?",
+        answers: ["Ialai", "Torol", "Sadeas", "Lirin"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Qué nombre recibe la espada esquirlada de Dalinar?",
-        answers: ["Juramentada", "Devastación", "Talón Solar", "Oathbringer"],
-        correct: 2
+        answers: ["Juramentada", "Devastación", "Talón Solar", "Sangre Nocturna"],
+        correct: 0
     },
     {
         type: "text",
@@ -48,9 +48,9 @@ const textQuestions = [
     },
     {
         type: "text",
-        question: "¿Quién fue el anterior portador de la hoja esquirlada Oathbringer?",
-        answers: ["Dalinar", "Gavilar", "Taravangian", "Sadeas"],
-        correct: 1
+        question: "¿Quién fue el anterior portador de la hoja esquirlada Juramentada?",
+        answers: ["Hacedor de Soles", "Gavilar", "Taravangian", "Adolin"],
+        correct: 0
     },
     {
         type: "text",
@@ -79,7 +79,7 @@ const textQuestions = [
     {
         type: "text",
         question: "¿En qué orden de Radiantes está Jasnah?",
-        answers: ["Forjadores de Vínculos", "Nominadores", "Rompedores del Cielo", "Moldeadores de Almas"],
+        answers: ["Forjadores de Vínculos", "Nominadores de lo otro", "Rompedores del Cielo", "Moldeadores de Almas"],
         correct: 1
     },
     {
@@ -108,14 +108,14 @@ const textQuestions = [
     },
     {
         type: "text",
-        question: "¿Qué espada esquirlada perdió Adolin?",
-        answers: ["Maya", "Oathbringer", "Juramentada", "Talón Solar"],
+        question: "¿Qué espada esquirlada dejo tirada Adolin?",
+        answers: ["Maya", "Sangre Nocturna", "Juramentada", "Talón Solar"],
         correct: 2
     },
     {
         type: "text",
         question: "¿Cómo se llama la esposa de Dalinar?",
-        answers: ["Evi", "Navani", "Ambas son correctas", "Jasnah"],
+        answers: ["Evi", "Navani", "1 y 2 son correctas", "Jasnah"],
         correct: 2
     },
     {
@@ -150,9 +150,9 @@ const textQuestions = [
     },
     {
         type: "text",
-        question: "¿Quién es el Herald que traicionó a los demás?",
+        question: "¿Quién es el Herald que fue traicionado por los demás?",
         answers: ["Taln", "Jezrien", "Ishar", "Nale"],
-        correct: 1
+        correct: 0
     },
     {
         type: "text",
@@ -163,14 +163,14 @@ const textQuestions = [
     {
         type: "text",
         question: "¿Qué habilidad especial tienen los Forjadores de Vínculos?",
-        answers: ["Volar", "Curar", "Ver el futuro", "Transformación"],
+        answers: ["Volar", "Conectar", "Ver el futuro", "Transformación"],
         correct: 1
     },
     {
         type: "text",
-        question: "¿Cómo se llama el planeta donde ocurre la historia?",
+        question: "¿Cómo se llama el planeta donde ocurre la historia de El Aliento?",
         answers: ["Scadrial", "Roshar", "Nalthis", "Sel"],
-        correct: 1
+        correct: 2
     },
     {
         type: "text",
@@ -199,7 +199,7 @@ const textQuestions = [
     },
     {
         type: "text",
-        question: "¿Qué metal permite a un alomante quemar la niebla?",
+        question: "¿Qué metal permite convertirse en un nacido de la bruma?",
         answers: ["Atium", "Lerasium", "Electrum", "Oro"],
         correct: 1
     },
@@ -260,7 +260,7 @@ const textQuestions = [
     {
         type: "text",
         question: "¿Qué son los Inquisidores de Acero?",
-        answers: ["Nobles poderosos", "Criaturas con clavos de metal en los ojos", "Guardias del Lord Legislador", "Alomantes comunes"],
+        answers: ["Nobles poderosos", "Criaturas con clavos de metal en los ojos", "Kandras de segunda generación", "Alomantes comunes"],
         correct: 1
     },
     {
@@ -277,7 +277,7 @@ const textQuestions = [
     },
     {
         type: "text",
-        question: "¿Cómo se llama el rey que se casa con Vin?",
+        question: "¿Cómo se llama el principe que se casa con Vin?",
         answers: ["Straff Venture", "Kelsier", "Elend Venture", "Cett"],
         correct: 2
     },
@@ -290,7 +290,7 @@ const textQuestions = [
     {
         type: "text",
         question: "¿Cómo se llama el kandra que ayuda a Vin?",
-        answers: ["TenSoon", "OreSeur", "Renoux", "Demoux"],
+        answers: ["TenSoon", "MeLaan", "Renoux", "Demoux"],
         correct: 0
     },
     {
@@ -314,8 +314,8 @@ const textQuestions = [
     {
         type: "text",
         question: "¿Qué metal detecta la alomancia?",
-        answers: ["Bronce", "Cobre", "Zinc", "Latón"],
-        correct: 0
+        answers: ["Latón", "Cobre", "Zinc", "Bronce"],
+        correct: 3
     },
     {
         type: "text",
@@ -339,14 +339,14 @@ const textQuestions = [
     {
         type: "text",
         question: "¿Quién es el protagonista de Mistborn Era 2?",
-        answers: ["Waxillium Ladrian", "Wayne", "Marasi", "Steris"],
-        correct: 0
+        answers: ["Steris", "Wayne", "Marasi", "Waxillium Ladrian"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Cuál es el apodo de Waxillium?",
-        answers: ["Wax", "Wire", "Wane", "Will"],
-        correct: 0
+        answers: ["Will", "Wire", "Wane", "Wax"],
+        correct: 3
     },
     {
         type: "text",
@@ -357,14 +357,14 @@ const textQuestions = [
     {
         type: "text",
         question: "¿Qué habilidad tiene Wayne?",
-        answers: ["Crear burbujas de velocidad", "Volar", "Ser invisible", "Leer mentes"],
-        correct: 0
+        answers: ["Leer mentes", "Volar", "Ser invisible", "Crear burbujas de velocidad"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Qué metal quema Wayne?",
-        answers: ["Bendalloy", "Cadmio", "Acero", "Hierro"],
-        correct: 0
+        answers: ["Hierro", "Cadmio", "Acero", "Bendaleo"],
+        correct: 3
     },
     {
         type: "text",
@@ -381,38 +381,32 @@ const textQuestions = [
     {
         type: "text",
         question: "¿En qué ciudad transcurre Mistborn Era 2?",
-        answers: ["Elendel", "Luthadel", "Urteau", "Fadrex"],
-        correct: 0
-    },
-    {
-        type: "text",
-        question: "¿Qué son los Desarraigados?",
-        answers: ["Habitantes de las tierras exteriores", "Nobles de Elendel", "Kandra modernos", "Inquisidores"],
-        correct: 0
+        answers: ["Fadrex", "Luthadel", "Urteau", "Elendel"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Qué metal crea burbujas de tiempo lento?",
-        answers: ["Cadmio", "Bendalloy", "Acero", "Hierro"],
-        correct: 0
+        answers: ["Hierro", "Bendalloy", "Acero", "Cadmio"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Qué metal crea burbujas de tiempo rápido?",
-        answers: ["Bendalloy", "Cadmio", "Atium", "Electrum"],
-        correct: 0
+        answers: ["Atium", "Cadmio", "Bendaleo", "Electrum"],
+        correct: 2
     },
     {
         type: "text",
         question: "¿Cómo se llama el tío de Wax?",
-        answers: ["Edwarn Ladrian", "Wayne", "Claude", "Tillaume"],
-        correct: 0
+        answers: ["Claude", "Wayne", "Edwarn Ladrian", "Tillaume"],
+        correct: 2
     },
     {
         type: "text",
         question: "¿Qué habilidad especial tiene Marasi?",
-        answers: ["Quemar cadmio", "Quemar bendalloy", "Quemar acero", "Quemar hierro"],
-        correct: 0
+        answers: ["Quemar acero", "Quemar bendalloy", "Quemar cadmio", "Quemar hierro"],
+        correct: 2
     },
     {
         type: "text",
@@ -447,8 +441,8 @@ const textQuestions = [
     {
         type: "text",
         question: "¿Cuál es la moneda principal en Roshar?",
-        answers: ["Esferas", "Monedas de luz", "Gemas", "Fragmentos"],
-        correct: 0
+        answers: ["Gemas", "Monedas de luz", "Esferas", "Fragmentos"],
+        correct: 2
     },
     {
         type: "text",
@@ -458,9 +452,9 @@ const textQuestions = [
     },
     {
         type: "text",
-        question: "¿Cómo se llama el reino de los muertos en Roshar?",
-        answers: ["Braize", "Damnation", "Shadesmar", "El Vacío"],
-        correct: 0
+        question: "¿Cómo se llama el reino donde vuelven los heraldos al morir?",
+        answers: ["Shadesmar", "Nalthis", "Braize", "El Vacío"],
+        correct: 2
     },
     {
         type: "text",
@@ -505,13 +499,7 @@ const textQuestions = [
         answers: ["Nominadores de lo Otro", "Portadores del Polvo", "Tejedores de Luz", "Rompedores del Cielo"],
         correct: 0
     },
-    {
-        type: "text",
-        question: "¿Qué son las Láminas Esquirladas?",
-        answers: ["Armas mágicas de gran poder", "Armaduras antiguas", "Spren cristalizados", "Hojas forjadas por Radiantes"],
-        correct: 0
-    },
-    {
+       {
         type: "text",
         question: "¿Cuál es el metal que usan en Roshar para la moneda?",
         answers: ["Esfera con luz de tormenta", "Oro", "Platino", "Acero"],
@@ -526,82 +514,113 @@ const textQuestions = [
     {
         type: "text",
         question: "¿Qué orden puede sanar?",
-        answers: ["Todas las que usan Regresión", "Solo Corredores del Viento", "Solo Rompedores del Cielo", "Ninguna"],
-        correct: 0
+        answers: ["Ninguna", "Solo Corredores del Viento", "Solo Rompedores del Cielo", "Todas las que usan Regresión"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Cómo se llama el hermano de Adolin?",
-        answers: ["Renarin", "Elhokar", "Kaladin", "Teft"],
-        correct: 0
+        answers: ["Kaladin", "Elhokar", "Renarin", "Teft"],
+        correct: 2
     },
     {
         type: "text",
         question: "¿Qué ciudad es conocida como la Ciudad de las Campanas?",
-        answers: ["Kharbranth", "Kholinar", "Urithiru", "Vedenar"],
-        correct: 0
+        answers: ["Vedenar", "Kholinar", "Urithiru", "Kharbranth"],
+        correct: 3
     },
     // MÁS PREGUNTAS MISTBORN
     {
         type: "text",
-        question: "¿Cómo murió Kelsier la primera vez?",
-        answers: ["El Lord Legislador lo mató", "Los Inquisidores lo capturaron", "Murió en los Pozos de Hathsin", "No murió"],
-        correct: 0
+        question: "¿Cómo murió Kelsier?",
+        answers: ["Murió traicionado por Mare", "Los Inquisidores lo capturaron", "Murió en los Pozos de Hathsin", "El Lord Legislador lo mató"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Qué son las brumas?",
-        answers: ["Una niebla mágica que cubre el mundo", "Un tipo de spren", "Almas de los muertos", "Polvo metálico"],
-        correct: 0
+        answers: ["Polvo metálico", "Un tipo de spren", "Almas de los muertos", "Una manifestación de Conservación"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Quién traicionó a la banda de Kelsier?",
-        answers: ["Nadie", "Marsh", "Dockson", "Clubs"],
-        correct: 0
+        answers: ["Clubs", "Marsh", "Dockson", "Nadie"],
+        correct: 3
     },
     {
         type: "text",
-        question: "¿Qué es Ruin?",
-        answers: ["Una deidad de la destrucción", "Un Inquisidor", "Un noble", "Una ciudad"],
-        correct: 0
+        question: "¿Qué es Ruina?",
+        answers: ["Una ciudad", "Un Inquisidor", "Un noble", "Una esquirla"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Qué es Preservation?",
-        answers: ["Una deidad de la preservación", "Un metal", "Una ciudad", "Un kandra"],
-        correct: 0
+        answers: ["Un kandra", "Un metal", "Una ciudad", "Una esquirla"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Quién se convierte en el Héroe de las Eras?",
-        answers: ["Sazed", "Vin", "Kelsier", "Elend"],
-        correct: 0
+        answers: ["Elend", "Vin", "Kelsier", "Sazed"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Qué ciudad es la capital del Imperio Final?",
-        answers: ["Luthadel", "Urteau", "Fadrex", "Elendel"],
-        correct: 0
+        answers: ["Elendel", "Urteau", "Fadrex", "Luthadel"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Qué es un koloss?",
-        answers: ["Una criatura creada con hemalurgia", "Un noble", "Un tipo de kandra", "Un alomante"],
-        correct: 0
+        answers: ["Un alomante", "Un noble", "Un tipo de kandra", "Una criatura creada con hemalurgia"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Quién es el spren de Lift?",
-        answers: ["Wyndle", "Syl", "Patrón", "Marfil"],
-        correct: 0
+        answers: ["Marfil", "Syl", "Patrón", "Wyndle"],
+        correct: 3
     },
     {
         type: "text",
         question: "¿Qué poder tiene Lift además de ser Radiante?",
-        answers: ["Convertir comida en Investidura", "Volar sin luz de tormenta", "Leer mentes", "Controlar el tiempo"],
+        answers: ["Controlar el tiempo", "Volar sin luz de tormenta", "Leer mentes", "Convertir comida en Investidura"],
+        correct: 3
+    },
+    {
+        type: "text",
+        question: "¿Qué heraldo esta relacionado con los Corredores del Viento?",
+        answers: ["Taln", "Ash", "Nale", "Jezrien"],
+        correct: 3
+    },
+    {
+        type: "text",
+        question: "¿Quien fue el primer portador de Odium que aparece?",
+        answers: ["Jezrien", "Taravangian", "Rayse", "Tanavast"],
+        correct: 2
+    },
+    {
+        type: "text",
+        question: "¿Como se llama la espada de Vasher en El Aliento de los Dioses?",
+        answers: ["Portadora de Sombras", "Sangre Nocturna", "Desgarradora", "Sombra Nocturna"],
+        correct: 1
+    },
+    {
+        type: "text",
+        question: "¿Cual fue el cuarto juramento de Szeth?",
+        answers: ["No lo hizo", "Juro cumplir la voluntad de Dalinar Kholin.", "Purgaré a los shin de sus falsos líderes, siempre que Dalinar Kholin me lo permita.", "Yo soy la ley"],
         correct: 0
-    }
+    },
+     {
+        type: "text",
+        question: "¿Quien fue el traidor de la expedición de Shallan en Shadesmar?",
+        answers: ["Mraize", "Mayalaran", "Adolin", "Patrón"],
+        correct: 3
+    },   
+     
 ];
 
 // Pool completo de preguntas (solo texto, SIN imágenes)
