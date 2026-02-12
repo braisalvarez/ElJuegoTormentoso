@@ -1,0 +1,19 @@
+# Archivos antiguos
+Untitled-1.html
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporales
+*.tmp
+*.temp

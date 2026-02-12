@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Códigos de Descuento - El Archivo de las Tormentas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header con Modo Infinito y Récord -->
+    <div class="top-header">
+        <button class="btn btn-infinite" onclick="startInfiniteMode()">
+            ♾️ Modo Infinito
+        </button>
+
+        <div class="max-score">
+            <div class="max-score-label">RÉCORD</div>
+            <div class="max-score-value" id="maxScoreValue">0</div>
+            <div class="max-score-subtitle">respuestas</div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- Niveles -->
+        <div class="levels-container" id="levelsContainer">
+            <!-- Los niveles se generarán aquí -->
+        </div>
+
+        <!-- Botón de Email -->
+        <a href="#" id="emailBtn" class="btn btn-email" style="display: none;">
+            📧 Enviar Correo con Códigos
+        </a>
+
+        <!-- Botón de Reset (solo visible en modo DEV) -->
+        <button id="resetBtn" class="btn" style="display: none; margin-top: 20px; background: #dc3545; color: white;" onclick="resetProgress()">
+            🔄 RESET - Borrar Todo el Progreso
+        </button>
+    </div>
+
+    <!-- Quiz Modal -->
+    <div class="quiz-modal" id="quizModal">
+        <div class="quiz-content">
+            <div class="quiz-header">
+                <div class="quiz-progress" id="quizProgress">Pregunta 1/5</div>
+            </div>
+            <div class="question-text" id="questionText"></div>
+            <div class="answers" id="answersContainer"></div>
+            <div class="feedback" id="feedback"></div>
+            <button class="btn btn-primary next-btn" id="nextBtn">Siguiente Pregunta</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="questions.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
