@@ -26,7 +26,7 @@ const textQuestions = [
         type: "text",
         question: "¿Cuál es el nombre del padre de Dalinar?",
         answers: ["Gavilar", "Torol", "Sadeas", "Ialai"],
-        correct: 1
+        correct: 0
     },
     {
         type: "text",
